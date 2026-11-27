@@ -1,0 +1,8 @@
+# Optional local camera, face-monitoring, phone-detection, and screen-capture dependencies.
+# They are not required for --simulate.
+opencv-python>=4.10,<5
+opencv-contrib-python>=4.10,<5
+mediapipe==0.10.21
+ultralytics>=8.3,<9
+mss>=10,<11
+numpy>=1.26,<2

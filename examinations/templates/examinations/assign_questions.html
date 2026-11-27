@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block content %}
+<p><a href="{% url 'examinations:exam-detail' exam.id %}">← {{ exam.title }}</a></p>
+<h1>Choose questions</h1>
+<p>Select the question pool for this {{ exam.total_marks }}-mark examination. If random selection is enabled, every candidate receives a different valid selection that adds up to exactly {{ exam.total_marks }} marks.</p>
+
+<form method="post" class="card">
+  {% csrf_token %}
+  {{ form.non_field_errors }}
+  <fieldset>
+    <legend>{{ form.questions.label }}</legend>
+    {{ form.questions.errors }}
+    {{ form.questions }}
+    <p class="muted">{{ form.questions.help_text }}</p>
+  </fieldset>
+  <p>
+    {{ form.randomize_questions.errors }}
+    {{ form.randomize_questions }}
+    <label for="{{ form.randomize_questions.id_for_label }}">{{ form.randomize_questions.label }}</label><br>
+    <span class="muted">{{ form.randomize_questions.help_text }}</span>
+  </p>
+  <button type="submit" class="btn btn-primary">Save question selection</button>
+</form>
+
+{% if exam.exam_questions.exists %}
+  <form method="post" class="actions" onsubmit="return confirm('Clear every selected question from this draft examination?');">
+    {% csrf_token %}
+    <button type="submit" name="remove_all" value="1" class="btn btn-danger">Clear selected questions</button>
+  </form>
+{% endif %}
+{% endblock %}

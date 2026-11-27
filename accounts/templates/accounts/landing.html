@@ -1,0 +1,181 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block title %}EXAM//SYS | Fair exams, clearly run{% endblock %}
+{% block head %}<link rel="stylesheet" href="{% static 'css/landing.css' %}">{% endblock %}
+{% block header %}{% endblock %}
+{% block body %}
+<main class="landing" id="top">
+  <header class="site-nav" aria-label="Site navigation">
+    <nav class="nav-links" aria-label="Landing page">
+      <a class="nav-pill" href="#system">How it works</a>
+      <a class="nav-pill" href="#principles">Our principles</a>
+    </nav>
+    <a class="nav-logo" href="#top" aria-label="EXAM SYS home">EXAM//SYS</a>
+    <div class="nav-actions">
+      <p class="nav-note">Fair by design<br>Ready when you are</p>
+      <a class="nav-login" href="#sign-in">Sign in <span class="arrow-dot" aria-hidden="true">&#8599;</span></a>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <span class="loop loop-left" aria-hidden="true"></span>
+    <span class="loop loop-right" aria-hidden="true"></span>
+    <div class="hero-heading">
+      <p class="kicker hero-kicker">The secure examination platform</p>
+      <h1 class="display" id="hero-title"><span>EXAMS RUN</span><span class="line-two">SUSPICIOUSLY SMOOTH</span></h1>
+      <span class="hero-pill one">Saved as you work</span>
+      <span class="hero-pill two">Fair papers, every time</span>
+      <span class="hero-pill three">Humans make the call</span>
+      <p class="hero-subtitle">One focused place to set, sit, monitor and mark an exam. No guesswork. No silent data loss.</p>
+    </div>
+
+    <div class="student-stage" aria-hidden="true">
+      <div class="student student-a">
+        <svg viewBox="0 0 260 360" role="presentation">
+          <g class="student-leg leg-a">
+            <path class="trousers outline" d="M105 246c-3 30-11 57-24 83l23 7c18-31 29-60 33-87z"/>
+            <path class="shoe outline" d="M78 324c-13 5-25 13-27 21 17 8 38 7 54-5l-1-9z"/>
+          </g>
+          <g class="student-leg leg-b">
+            <path class="trousers outline" d="M132 244c8 29 19 57 34 82l20-12c-10-29-17-55-21-81z"/>
+            <path class="shoe outline" d="M164 321c-1 9 1 18 8 23 18-2 33-10 39-19-8-8-18-12-28-13z"/>
+          </g>
+          <path class="orange outline" d="M88 122c12-15 31-22 52-18 29 5 46 29 43 61l-11 91-78-4-18-88c-4-17 0-31 12-42z"/>
+          <path class="skin outline" d="M111 92l-1 22c10 10 24 11 34 2l-4-27z"/>
+          <ellipse class="skin outline" cx="126" cy="68" rx="35" ry="39"/>
+          <path class="hair outline" d="M92 71c-4-35 23-55 52-44 16 6 24 20 22 34-15-13-34-15-55-7-3 13-3 25 0 36-10-3-17-10-19-19z"/>
+          <path class="thin" d="M146 70c5 2 8 5 9 9M126 69h.2M148 86c-7 5-15 6-22 2"/>
+          <g class="student-arm">
+            <path class="orange outline" d="M91 132c-22 22-35 45-39 70l25 6c11-21 25-37 42-51z"/>
+            <path class="skin outline" d="M52 199c-7 7-7 15-1 23 9 5 17 1 25-13z"/>
+          </g>
+          <path class="orange outline" d="M170 133c18 17 28 37 31 61l-25 7c-7-19-17-34-31-46z"/>
+          <path class="skin outline" d="M176 194c-5 10-3 18 7 22 9 1 15-5 18-18z"/>
+          <g transform="rotate(3 129 196)">
+            <rect class="paper outline" x="58" y="168" width="134" height="72" rx="3"/>
+            <rect class="yellow outline" x="66" y="157" width="119" height="18" rx="2"/>
+            <text class="book-title" x="125" y="207" text-anchor="middle">CASE NOTES</text>
+            <path class="thin" d="M73 218h105"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="student student-b">
+        <svg viewBox="0 0 260 360" role="presentation">
+          <g class="student-leg leg-a">
+            <path class="orange outline" d="M102 245c-3 28-11 58-23 85l23 7c18-31 29-61 33-90z"/>
+            <path class="shoe outline" d="M77 325c-15 5-25 13-28 21 18 8 39 7 55-5l-2-10z"/>
+          </g>
+          <g class="student-leg leg-b">
+            <path class="orange outline" d="M133 244c8 31 20 59 35 83l20-13c-10-27-17-54-20-80z"/>
+            <path class="shoe outline" d="M166 322c-1 10 2 18 9 23 18-3 32-10 38-20-8-8-18-12-27-13z"/>
+          </g>
+          <path class="paper outline" d="M88 123c12-16 32-23 53-19 29 6 46 30 43 62l-12 90-79-4-17-88c-4-17 0-31 12-41z"/>
+          <path class="skin outline" d="M110 92l-1 22c10 10 24 11 35 2l-4-28z"/>
+          <ellipse class="skin outline" cx="126" cy="68" rx="35" ry="39"/>
+          <path class="hair outline" d="M92 69c-2-29 18-49 43-46 25 2 40 23 31 49-7-6-13-15-16-26-13 11-32 16-55 14l-3 9z"/>
+          <path class="thin" d="M144 69c5 2 8 5 9 9M124 69h.2M147 86c-7 5-15 6-22 2"/>
+          <path class="paper outline" d="M91 132c-22 22-34 46-38 69l24 7c11-20 24-37 41-51z"/>
+          <path class="skin outline" d="M53 199c-7 7-7 15-1 23 9 5 17 1 25-13z"/>
+          <g class="student-arm">
+            <path class="paper outline" d="M170 133c18 17 28 37 31 61l-25 7c-7-19-17-34-31-46z"/>
+            <path class="skin outline" d="M176 194c-5 10-3 18 7 22 9 1 15-5 18-18z"/>
+          </g>
+          <g transform="rotate(-4 128 197)">
+            <rect class="yellow outline" x="57" y="168" width="136" height="72" rx="3"/>
+            <rect class="orange outline" x="65" y="156" width="120" height="19" rx="2"/>
+            <text class="book-title" x="125" y="205" text-anchor="middle">FAIR PLAY</text>
+            <path class="thin" d="M73 217h105"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="curve-marquee" aria-label="Platform principles">
+    <div class="marquee-track" aria-hidden="true">
+      <span>FAIR BY DESIGN <b>&bull;</b> SAVED AS YOU GO <b>&bull;</b> REVIEWED BY PEOPLE <b>&bull;</b>&nbsp;</span>
+      <span>FAIR BY DESIGN <b>&bull;</b> SAVED AS YOU GO <b>&bull;</b> REVIEWED BY PEOPLE <b>&bull;</b>&nbsp;</span>
+    </div>
+  </section>
+
+  <section class="manifesto" id="principles" aria-labelledby="principles-title">
+    <div class="manifesto-sticky">
+      <p class="kicker manifesto-label">A bit about how we work</p>
+      <h2 class="kinetic-copy" id="principles-title" data-ink>We believe exam integrity needs clarity. That’s why timing is enforced by the server, work is saved as it happens, and every monitoring flag stays advisory until a person reviews it.</h2>
+      <span class="scribble scribble-one">Privacy stays in the room</span>
+      <span class="scribble scribble-two">No robot verdicts</span>
+    </div>
+  </section>
+
+  <section class="system" id="system" aria-labelledby="system-title">
+    <div class="section-head">
+      <p class="kicker">One system, three clear jobs</p>
+      <h2 class="display" id="system-title">EVERY EXAM<br>FROM SETUP TO<br><em>SIGNED OFF.</em></h2>
+    </div>
+    <div class="system-grid">
+      <article class="system-card reveal">
+        <span class="card-number">01</span>
+        <svg class="card-icon" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 53 40 77 85 20" fill="none" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Set it up right</h3>
+        <p>Examiners build balanced papers, enroll candidates and preview the full experience before publishing.</p>
+      </article>
+      <article class="system-card reveal">
+        <span class="card-number">02</span>
+        <svg class="card-icon" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="35" fill="none" stroke="currentColor" stroke-width="10"/><path d="M50 28v23l15 10" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/></svg>
+        <h3>Keep work safe</h3>
+        <p>Answers save automatically, reconnect safely after network trouble, and never extend the server deadline.</p>
+      </article>
+      <article class="system-card reveal">
+        <span class="card-number">03</span>
+        <svg class="card-icon" viewBox="0 0 100 100" aria-hidden="true"><path d="M8 50s15-26 42-26 42 26 42 26-15 26-42 26S8 50 8 50Z" fill="none" stroke="currentColor" stroke-width="9"/><circle cx="50" cy="50" r="11" fill="currentColor"/></svg>
+        <h3>Review, don’t assume</h3>
+        <p>Gaze, phone and connection indicators are evidence for review. They never change marks or prove misconduct alone.</p>
+      </article>
+    </div>
+  </section>
+
+  <aside class="privacy-strip" aria-label="Platform guarantees">
+    <div class="privacy-item">Server-controlled time</div>
+    <div class="privacy-item">Role-based access</div>
+    <div class="privacy-item">Private evidence</div>
+    <div class="privacy-item">Verifiable reports</div>
+  </aside>
+
+  <section class="auth-section" id="sign-in" aria-labelledby="sign-in-title">
+    <div class="auth-story">
+      <div>
+        <p class="kicker">Ready when you are</p>
+        <h2 class="display" id="sign-in-title">ENTER THE<br><em>RIGHT</em><br>ROOM.</h2>
+      </div>
+      <p class="auth-story-copy">Candidates take assigned exams. Examiners create, monitor and grade. Administrators manage people and access.</p>
+    </div>
+    <div class="auth-panel">
+      <h3>Sign in</h3>
+      <p class="auth-lead">Choose your role, then use your account details.</p>
+      <form class="landing-form" method="post" action="{% url 'login' %}" novalidate>
+        {% csrf_token %}
+        <fieldset>
+          <legend class="sr-only">Sign in as</legend>
+          <div class="role-options">
+            {% for radio in form.role %}
+              <label class="role-option">
+                {{ radio.tag }}
+                <span>{{ radio.choice_label }}<small>{% if radio.data.value == 'CANDIDATE' %}Take an exam{% elif radio.data.value == 'EXAMINER' %}Set and review{% else %}Manage access{% endif %}</small></span>
+              </label>
+            {% endfor %}
+          </div>
+        </fieldset>
+        <div class="field-row">
+          <div class="field"><label for="{{ form.username.id_for_label }}">Username</label>{{ form.username }}</div>
+          <div class="field"><label for="{{ form.password.id_for_label }}">Password</label>{{ form.password }}</div>
+        </div>
+        <input type="hidden" name="next" value="{% url 'accounts:dashboard' %}">
+        <button class="submit-button" type="submit">Sign in securely <span class="arrow-dot" aria-hidden="true">&#8599;</span></button>
+      </form>
+      <p class="form-note">Your role is checked on the server. Monitoring indicators remain advisory and never alter a result automatically.</p>
+    </div>
+  </section>
+</main>
+{% endblock %}
+{% block scripts %}<script src="{% static 'js/landing.js' %}" defer></script>{% endblock %}
